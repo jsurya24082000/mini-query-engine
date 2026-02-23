@@ -1,0 +1,11 @@
+order_id,customer_id,city,amount,status,date
+1021,C021,NYC,195.00,completed,2024-01-25
+1022,C022,Denver,340.25,completed,2024-01-25
+1023,C023,LA,225.00,pending,2024-01-26
+1024,C024,Chicago,480.50,completed,2024-01-26
+1025,C025,Boston,165.00,completed,2024-01-27
+1026,C026,Denver,290.75,cancelled,2024-01-27
+1027,C027,Seattle,410.00,completed,2024-01-28
+1028,C028,NYC,355.00,pending,2024-01-28
+1029,C029,LA,590.00,completed,2024-01-29
+1030,C030,Denver,205.50,completed,2024-01-29
